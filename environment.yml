@@ -1,0 +1,12 @@
+name: robo_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pybullet
+  - numpy
+  - opencv
+  - matplotlib
+  - pip
+  - pip:
+      - mediapipe>=0.10.14

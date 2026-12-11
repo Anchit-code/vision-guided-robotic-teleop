@@ -2,7 +2,7 @@
 
 A real-time, hardware-free robotic manipulation digital twin that maps monocular webcam hand tracking (**MediaPipe Tasks Vision**) to a 7-DoF **Franka Panda** manipulator inside a rigid-body physics simulation (**PyBullet**).
 
-Unlike basic kinematic animations, this system solves 3D Damped Least Squares Inverse Kinematics (IK) in real time(span)(end_span), simulates Coulomb contact friction for pick-and-place object stacking, filters hand-tracking jitter via Exponential Moving Average (EMA) conditioning, and logs 6-DoF joint force-torque telemetry alongside Cartesian tracking error.
+Unlike basic kinematic animations, this system solves 3D Damped Least Squares Inverse Kinematics (IK) in real time, simulates Coulomb contact friction for pick-and-place object stacking, filters hand-tracking jitter via Exponential Moving Average (EMA) conditioning, and logs 6-DoF joint force-torque telemetry alongside Cartesian tracking error.
 
 ## System Architecture
 
